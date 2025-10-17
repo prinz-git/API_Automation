@@ -1,0 +1,8 @@
+email,password,expectedStatus,expectedMessage
+newuser@test.com,ValidPass123,201,User registered
+newuser@test.com,ValidPass123,409,Email already registered
+,ValidPass123,400,Email is required
+nopass@test.com,,400,Password is required
+invalidemail,ValidPass123,400,Invalid email format
+shortpass@test.com,123,400,Password must be at least 6 characters
+empty@test.com, ,400,Email and password cannot be empty

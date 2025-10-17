@@ -1,0 +1,6 @@
+email,password,expected_status,expected_message
+newuser@test.com,ValidPass123,200,token
+notregistered@example.com,SomePass,401,User not registered
+validuser@example.com,WrongPass,401,Invalid password
+,NoPassword,400,Email is required
+user@example.com,,400,Password is required
